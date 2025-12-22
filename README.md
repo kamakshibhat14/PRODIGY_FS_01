@@ -1,69 +1,75 @@
-# 🚀 Employment Management System | Full Stack Web Application
+# 🔐 Secure User Authentication System | Flask Web Application
 
-A **Flask-based Employment Management System** developed as **Task-02** during my internship with **Prodigy InfoTech**.  
-This application helps manage employee records efficiently with **CRUD operations, secure authentication, and a responsive user interface**.
+A **Flask-based Secure User Authentication System** developed as **Task-01** during my internship with **Prodigy InfoTech**.  
+This project implements a complete authentication flow including **user registration, login, session management, and access control**, following best practices in web security.
 
 ---
 
 ## 📌 Project Overview
 
-The Employment Management System is designed to allow authorized users to **register, manage, search, and maintain employee details** through a secure web application.  
-It focuses on clean architecture, role-based access, and usability.
+The Secure User Authentication System allows users to **register, log in, and access protected pages securely**.  
+It focuses on **password safety, session handling, and controlled access**, ensuring that only authenticated users can view restricted content.
 
 ---
 
-## ✨ Key Features
+## ✨ Key Features Implemented
 
-- 👥 Employee Registration & Management  
-  Add, update, view, and delete employee records
+- 📝 **User Registration & Login**  
+  Form-based authentication with proper validation
 
-- 🔍 Search & Filter  
-  Quickly find employees based on relevant details
+- 🔑 **Password Hashing**  
+  Secure password storage using `werkzeug.security`
 
-- 🛡️ Secure Login & Authentication  
-  Ensures only authorized users can access the system
+- 🧠 **Session Management**  
+  Maintains user login state across pages
 
-- 📊 Dashboard  
-  Displays an overview of employee information
+- 🚫 **Flash Messages**  
+  Real-time feedback for actions such as invalid login, user already exists, etc.
 
-- 📁 Well-Structured Backend  
-  Separate handling of templates, static files, and backend logic
+- 🚪 **Logout Functionality**  
+  Safely ends user sessions
 
-- 🎨 Responsive UI  
-  Clean and mobile-friendly interface using Bootstrap and custom CSS
+- 🛡️ **Protected Dashboard**  
+  Accessible only after successful authentication
+
+- 🎨 **Responsive UI**  
+  Designed using Bootstrap and custom CSS
 
 ---
 
 ## 🛠️ Technologies Used
 
-- **Python Flask** – Backend framework for handling business logic  
-- **SQLite** – Lightweight database for employee data storage  
-- **Jinja2** – Templating engine for dynamic HTML rendering  
+- **Python Flask** – Backend framework  
+- **SQLite** – Lightweight database for user data  
+- **Werkzeug Security** – Password hashing and verification  
+- **Jinja2** – Dynamic HTML templating  
 - **HTML & CSS** – Frontend structure and styling  
-- **Bootstrap** – Responsive UI and layout  
-- **Session Management** – Maintains secure login state  
+- **Bootstrap** – Responsive UI design  
+- **Session Management** – Secure login state handling  
 
 ---
 
 ## 📚 What I Learned
 
-- ✔ Implementing CRUD operations in a Flask web application  
-- ✔ Designing secure login and authentication systems  
-- ✔ Managing databases using SQLite  
-- ✔ Structuring Flask applications with templates and static assets  
-- ✔ Building responsive and user-friendly UIs with Bootstrap  
+- ✔ Building a complete authentication system using Flask  
+- ✔ Secure password handling with hashing techniques  
+- ✔ Managing user sessions and protecting routes  
+- ✔ Using Jinja2 templates for dynamic content rendering  
+- ✔ Designing responsive and user-friendly interfaces  
+- ✔ Applying best practices in web security and usability  
 
 ---
 
 ## 🎯 Outcome
 
-This project provided **hands-on experience in full stack development** and strengthened my understanding of building **scalable and secure management systems**.  
-It enhanced my skills in backend logic, database handling, and frontend responsiveness.
+This task provided **strong hands-on experience in Flask and authentication workflows**, helping me understand how secure login systems are built and managed in real-world web applications.  
+It strengthened my foundation in **full stack development and web security concepts**.
 
 ---
 
 
 
----
 
-⭐ If you find this project useful, feel free to star the repository!
+
+
+--
